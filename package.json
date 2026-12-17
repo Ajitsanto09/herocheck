@@ -22,7 +22,7 @@
     "@vitejs/plugin-react": "^6.1.2",
     "oxlint": "^1.90.0",
     "typescript": "~7.0.2",
-    "vite": "^8.3.6"
+    "vite": "^8.4.4"
   },
   "description": "Check your hero image. Fix unreadable text. Copy the CSS.",
   "license": "MIT",
